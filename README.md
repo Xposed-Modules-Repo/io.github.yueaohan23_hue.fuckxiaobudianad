@@ -16,14 +16,14 @@ lsposed模块，需要root，致敬清新和minimax m4
   <p align="center">
     去除小步点广告，非常强大，内置很多策略，未唤醒的广告也能消杀，草泥马的小步点制作者，fuck you，致敬清和MiniMax M4
     <br />
-    <a href="https://github.com/yueaohan23-hue/fuckxioabudian"><strong>探索本项目的文档 »</strong></a>
+    <a href="https://github.com/yueaohan23-hue/fuckxiaobudian"><strong>探索本项目的文档 »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/yueaohan23-hue/fuckxioabudian/releases/new">查看应用包</a>
+    <a href="https://github.com/yueaohan23-hue/fuckxiaobudian/releases/new">查看应用包</a>
     ·
-    <a href="https://github.com/yueaohan23-hue/fuckxioabudian/issues">报告Bug</a>
+    <a href="https://github.com/yueaohan23-hue/fuckxiaobudian/issues">报告Bug</a>
     ·
-    <a href="https://github.com/yueaohan23-hue/fuckxioabudian/issues">提出新特性</a>
+    <a href="https://github.com/yueaohan23-hue/fuckxiaobudian/issues">提出新特性</a>
   </p>
 
 </p>
